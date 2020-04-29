@@ -32,6 +32,10 @@ $ Your free text here $
 - $Annotator Last Name 1$, $Annotator First Name 1$ ($Affiliation$)
 - $Annotator Last Name 1$, $Annotator First Name 1$ ($Affiliation$)
 
+### Editors
+
+- $Editor Last Name 1$, $Editor First Name 1$ ($Affiliation$)
+
 ### Works
 
 *The following section lists works that were tagged in this project*
@@ -41,12 +45,16 @@ $ Your free text here $
 - $Work Title$, $Author Name$
 - $Work Title$, $Author Name$
 
-### Funding
+### Additional Information
 
-- $Funding Agency$
+$ Free text, can be about anything related to the data you share, including things that were not corrected, details about your doubts, etc. $
 
 ### Citation
 
 $How to cite, free text, can be latex$
+
+### Funding
+
+- $Funding Agency$
 
 ```
