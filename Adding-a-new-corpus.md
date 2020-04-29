@@ -4,9 +4,9 @@ To add a new corpus, select a directory at the root of the repository depending 
 
 - `fr` for Classical French
 - `fro` for Medieval/Old French
-- `lasla` for Latin using the LASLA data
+- `latin-classical` for Classical Latin
 
-In this folder, create a new folder with the name of your project, for example `/lasla/clerice-phd`
+In this folder, create a new folder with the name of your project, for example `/latin-classical/clerice-phd`
 
 ## Files in the project directory
 
